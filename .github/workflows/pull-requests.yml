@@ -3,6 +3,9 @@ name: Flagsmith PHP Pull Request
 on:
   pull_request:
 
+permissions:
+  contents: read  # Check out the repository and its submodules
+
 jobs:
   test:
     runs-on: ubuntu-latest
