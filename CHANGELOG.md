@@ -1,5 +1,20 @@
 # Changelog
 
+## [5.5.1](https://github.com/Flagsmith/flagsmith-php-client/compare/v5.5.0...v5.5.1) (2026-12-05)
+
+
+### CI
+
+* Add explicit GITHUB_TOKEN permissions to pull request workflow ([#166](https://github.com/Flagsmith/flagsmith-php-client/issues/166)) ([aab2492](https://github.com/Flagsmith/flagsmith-php-client/commit/aab2492b112b6ce8912417f36c6e4128f636deb9))
+* Pin GitHub Actions to commit SHAs ([#168](https://github.com/Flagsmith/flagsmith-php-client/issues/168)) ([6f87546](https://github.com/Flagsmith/flagsmith-php-client/commit/6f875465c25108047941a95d4834171bbd1f5608))
+* Update sdk-spec to v0.10.1 ([#169](https://github.com/Flagsmith/flagsmith-php-client/issues/169)) ([520df5c](https://github.com/Flagsmith/flagsmith-php-client/commit/520df5c5676a18abfac22c2b631446f28dbd95d6))
+
+
+### Other
+
+* remove release-please workflow ([#163](https://github.com/Flagsmith/flagsmith-php-client/issues/163)) ([3d19ca0](https://github.com/Flagsmith/flagsmith-php-client/commit/3d19ca00e4f6f49c87d035d0b1eb4afbc64ca015))
+* Use the shared Renovate preset ([#165](https://github.com/Flagsmith/flagsmith-php-client/issues/165)) ([d470eeb](https://github.com/Flagsmith/flagsmith-php-client/commit/d470eeb888eaef279073c16c3933327bc094fd28))
+
 ## [5.5.0](https://github.com/Flagsmith/flagsmith-php-client/compare/v5.4.0...v5.5.0) (2026-11-23)
 
 
