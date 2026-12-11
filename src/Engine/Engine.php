@@ -432,7 +432,10 @@ class Engine
                     && !str_contains($contextValue, $condition->value);
 
             case SegmentConditionOperator::REGEX:
-                return (bool) preg_match("/{$condition->value}/", (string) $contextValue);
+                // Escape any unescaped "/" so it is not read as the end of the pattern
+                $pattern = preg_replace('#(?<!\\\\)((?:\\\\\\\\)*)/#', '$1\\/', (string) $condition->value);
+
+                return (bool) preg_match("/{$pattern}/", (string) $contextValue);
         }
 
         if ($contextValue === null) {
